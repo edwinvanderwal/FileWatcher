@@ -29,7 +29,8 @@ public class Deelnemer {
     
     @Override
     public String toString() {
-        return "" + startnummer + "" + naam + " " + vereniging + " " + woonplaats + " " + onderdeel + "";
+        String verenigingPart = vereniging == null ? "" : vereniging + " ";
+        return "" + startnummer + "" + naam + " " + verenigingPart + woonplaats + " " + onderdeel + "";
     }
 
     public String getMedailleString() {
